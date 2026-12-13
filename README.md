@@ -170,3 +170,42 @@ GitHub: https://github.com/AmritSingh-987
 ## License
 
 MIT License.
+
+---
+
+## Application Screenshots
+
+### Weekly Planning and Volunteer Selection
+
+| Weekly Planner | Volunteer Selection | Coordinator Overview |
+|:---:|:---:|:---:|
+| <img src="screenshots/01_weekly_planner.png" width="280"> | <img src="screenshots/2_volunteer_selection.png" width="280"> | <img src="screenshots/03_coordinator_overview.png" width="280"> |
+
+### Shift Details and Booking
+
+| Shift Details | Booking Success | My Bookings |
+|:---:|:---:|:---:|
+| <img src="screenshots/04_shift_details.png" width="280"> | <img src="screenshots/05_booking_success.png" width="280"> | <img src="screenshots/06_my_bookings.png" width="280"> |
+
+### Cancellation and Volunteer Experience
+
+| Cancel Confirmation | Cancel Success | Retired Volunteer |
+|:---:|:---:|:---:|
+| <img src="screenshots/07_cancel_confirmation.png" width="280"> | <img src="screenshots/08_cancel_success.png" width="280"> | <img src="screenshots/09_retired_volunteer.png" width="280"> |
+
+### Task Restrictions and Usability
+
+| Vet Trip Details | Medication Restriction | Usability Improvement |
+|:---:|:---:|:---:|
+| <img src="screenshots/10_vet_trip_details.png" width="280"> | <img src="screenshots/11_medication_restricted.png" width="280"> | <img src="screenshots/13_usability_improvement.png" width="280"> |
+
+### Automated Testing
+
+The application was evaluated using 12 automated tests. All 12 tests passed.
+
+<p align="center">
+  <img src="screenshots/12_automated_tests.png" width="850">
+</p>
+
+---
+
